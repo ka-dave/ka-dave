@@ -10,3 +10,4 @@ Site Reliability Engineer specializing in Kubernetes, cloud infrastructure, and 
 
 - Connect on [LinkedIn](https://linkedin.com/in/karan-d) 💼
 - Explore my work on [GitHub](https://github.com/ka-dave) 🛠️
+- https://certdirectory.io/profile/karan-dave06
